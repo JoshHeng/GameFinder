@@ -265,6 +265,22 @@
             "audience": false,
 
             "tags": ["coop", "drawing"]
-        }
+        },
+		{
+			"name": "HiddenO",
+			"description": "Would you let a friend pick your next karaoke song? Answer O (yes) or X (no), then predict the room's total O answers, including yours. Create a room and send the invite link to friends. Free browser play without an account, in English and Korean. Choose light questions for mixed-age groups.",
+			"url": "https://www.hiddeno.com/en",
+			"image": "hiddeno.jpg",
+			"gradient": "linear(to-br, teal.700, green.600)",
+			"minPlayers": 3,
+			"maxPlayers": 12,
+			"familyFriendly": "optional",
+			"manualCensoring": false,
+			"audience": false,
+			"tags": [
+				"personal",
+				"funny"
+			]
+		}
 	]
 }
