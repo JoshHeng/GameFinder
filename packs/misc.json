@@ -265,6 +265,21 @@
             "audience": false,
 
             "tags": ["coop", "drawing"]
-        }
+        },
+		{
+			"name": "Purr Pier",
+			"description": "Meet at the dock as a Bard and a Monk. Sit together to help each other hook and reel in fish, then cook your catch.",
+			"url": "https://purrpier.com/",
+			"image": "purr-pier.png",
+			"gradient": "linear(to-tr, teal.500, blue.600)",
+
+			"minPlayers": 1,
+			"maxPlayers": 100,
+			"familyFriendly": false,
+			"manualCensoring": false,
+			"audience": false,
+
+			"tags": ["coop"]
+		}
 	]
 }
