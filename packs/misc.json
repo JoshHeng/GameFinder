@@ -265,6 +265,21 @@
             "audience": false,
 
             "tags": ["coop", "drawing"]
-        }
+        },
+		{
+			"name": "Lantern Dynasty",
+			"description": "An online action RPG for solo players or parties of up to five. Choose the same server and meet by the drum in Lowmarket for a first hunt together. Ages 16+. A free account is required. Optional purchases include randomized items.",
+			"url": "https://lanterndynasty.com/play/?utm_source=joshheng_gamefinder&utm_medium=directory&utm_campaign=browser_launch",
+			"gradient": "linear(to-tr, red.700, orange.500)",
+			"minPlayers": 1,
+			"maxPlayers": 5,
+			"familyFriendly": false,
+			"manualCensoring": false,
+			"audience": false,
+			"tags": [
+				"coop",
+				"action"
+			]
+		}
 	]
 }
